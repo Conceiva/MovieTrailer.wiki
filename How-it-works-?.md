@@ -51,7 +51,7 @@ Each time you run the Mezzmo Movie Trailers Channel with the trailers command, i
 
 <br>
 
-Lastly, when you run the Mezzmo Movie Trailers Channel with the stats command, you can see a current sets of statistics from the tracker database.
+Lastly, when you run the Mezzmo Movie Trailers Channel with the stats command, you can see a current sets of statistics from the trailer database.
 
 
 
