@@ -1,6 +1,8 @@
 # Welcome to the Mezzmo Movie Trailers Channel 2 wiki!
 
-## A new client / server version of the Mezzmo Movie Trailers channel
+## A new client / server version of the Mezzmo Movie Trailers Channel
+
+**This Wiki page is still under construction.  Please check back often for the latest updates**
 
 ### Overview
 
@@ -15,7 +17,8 @@ This new version of the Mezzmo Movie Trailers channel, like the original version
 [Now Playing](https://www.themoviedb.org/movie/now-playing) <br>
 [Upcoming](https://www.themoviedb.org/movie/upcoming) <br>
 [Popular](https://www.themoviedb.org/movie) <br>
-[Top Rated](https://www.themoviedb.org/movie/top-rated) 
+[Top Rated](https://www.themoviedb.org/movie/top-rated) <br>
+
 
 You might be wondering what makes this different than other trailer solutions ?  This is a server driven solution which provides an unparalleled level of automatic and doesn't requires touching each client to install and maintain software.  When accessing the Mezzmo Movie Trailers Channel via a Kodi client running the [Mezzmo Kodi Addon](https://github.com/Conceiva/MezzmoKodiPlugin/wiki)n, you can even launch directly into playing a Mezzmo Movie Trailers channel movie directly from the context menu.  The Mezzmo Kodi addon searches your Kodi database and presents a Play From Mezzmo option if the movie is in your library.     
 
