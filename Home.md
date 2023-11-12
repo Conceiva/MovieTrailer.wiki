@@ -20,7 +20,7 @@ This new version of the Mezzmo Movie Trailers channel, like the original version
 [Top Rated](https://www.themoviedb.org/movie/top-rated) <br>
 
 
-You might be wondering what makes this different than other trailer solutions ?  This is a server driven solution which provides an unparalleled level of automatic and doesn't requires touching each client to install and maintain software.  When accessing the Mezzmo Movie Trailers Channel via a Kodi client running the [Mezzmo Kodi Addon](https://github.com/Conceiva/MezzmoKodiPlugin/wiki)n, you can even launch directly into playing a Mezzmo Movie Trailers channel movie directly from the context menu.  The Mezzmo Kodi addon searches your Kodi database and presents a Play From Mezzmo option if the movie is in your library.     
+You might be wondering what makes this different than other trailer solutions ?  This is a server driven solution which provides an unparalleled level of automation and doesn't requires touching each client to install and maintain software.  When accessing the Mezzmo Movie Trailers Channel via a Kodi client running the [Mezzmo Kodi Addon](https://github.com/Conceiva/MezzmoKodiPlugin/wiki)n, you can even launch directly into playing a Mezzmo Movie Trailers channel movie directly from the context menu.  The Mezzmo Kodi addon searches your Kodi database and presents a Play From Mezzmo option if the movie is in your library.     
 
 
 ***
