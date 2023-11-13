@@ -36,12 +36,25 @@ The client comes with a [sample configuration file](https://github.com/Conceiva/
 
 After setting up and running the client, you will install the server folder onto your Mezzmo server.  The configuration options are under properties and then the Settings button.
 
-![settings1](https://github.com/Conceiva/MovieTrailer/assets/63779136/5af8627d-bb73-44d9-9cf1-f210e302f001)
-
-The server has a small number of settings.
+<br>
 
 
+![settings2](https://github.com/Conceiva/MovieTrailer/assets/63779136/bfd521d4-ba84-4d21-92cf-5237d4c06221)
 
+The server has a small number of settings. <br>
+
+
+| Setting Option        |                          Definition and proper usage                                       |
+|-----------------------|--------------------------------------------------------------------------------------------|
+| e:\mezzmo_channels\   | This is the trailer and database storage location from your Mezzmo server so it can find   |
+|                       | them.  This needs to match the client setting for the Mezzmo location.                     |
+| Video                 | This is the media type which Mezzmo will send to the clients.  Video is the default.  Use  |
+|                       | Trailer if you are running with the Mezzmo Kodi addon and want the Play from Mezzmo option |
+| Leave Blank           | Default keywords can be used to send keywords to the clients for the trailer files. The    |
+|                       | default is blank.  In this example I used nosync to tell the Mezzmo Kodi addon not to sync |
+|                       | the trailer files to Kodi's database.                                                      |
+| N                     | Detailed logging can be enabled to troubleshoot server issues.  If enabled a logfile will  |
+|                       | be written in the local storage location above \trailers folder.  Default is N.            |      
 
 
 <br>
