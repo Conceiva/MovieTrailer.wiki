@@ -15,7 +15,7 @@ Full metadata is available for the underlying movie for the trailer along with t
 
 ![library2](https://github.com/Conceiva/MovieTrailer/assets/63779136/30712cbc-ed9b-48fb-ad78-aa8309c33e51)
 
-Clicking on the context menu you will see a Play Movie From Mezzmo option (versions 1.1.9.7 / 2.1.9.7 and higher of the [Mezzmo Kodi Addon](https://github.com/Conceiva/MezzmoKodiPlugin/wiki)) if the movie is found in your Kodi library.  This could likely be the case for Popular and Top Rated movies.  Now Playing and Upcoming are less likely to be found.
+Clicking on the context menu you will see a Play Movie From Mezzmo option (versions 1.1.9.7 / 2.1.9.7 and higher of the [Mezzmo Kodi Addon](https://github.com/Conceiva/MezzmoKodiPlugin/wiki)) if the movie is found in your Kodi library.  This could likely be the case for Popular and Top Rated movies.  Now Playing and Upcoming are less likely to be found.  This is also an easy way to know if you already have the movie or not.
 
 ![library3](https://github.com/Conceiva/MovieTrailer/assets/63779136/c493958d-ce61-447d-8dac-5ae1a2b79f06)
 
