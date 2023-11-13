@@ -17,7 +17,10 @@ Full metadata is available for the underlying movie for the trailer along with t
 
 Clicking on the context menu you will see a Play Movie From Mezzmo option (versions 1.1.9.7 / 2.1.9.7 and higher of the [Mezzmo Kodi Addon](https://github.com/Conceiva/MezzmoKodiPlugin/wiki)) if the movie is found in your Kodi library.  This could likely be the case for Popular and Top Rated movies.  Now Playing and Upcoming are less likely to be found.  This is also an easy way to know if you already have the movie or not.
 
-![library3](https://github.com/Conceiva/MovieTrailer/assets/63779136/c493958d-ce61-447d-8dac-5ae1a2b79f06)
+Additionally you will see a Mezzmo a Mezzmo Play Trailers option if you have [local trailers](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#multiple-movie-trailers) enabled and are using the [Mezzmo Trailer Checker](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki) to download local trailers for your Mezzmo library.  This is a way to play additional trailers for your library.  Kodi typically only supports a single trailer.
+
+![library5](https://github.com/Conceiva/MovieTrailer/assets/63779136/70181d6a-8bfe-417b-a150-2acce0d3a50b)
+
 
 
 <br> <br> <br>
