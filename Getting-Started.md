@@ -16,8 +16,9 @@ Before getting started with the Mezzmo Movie Trailers Channel 2 software it is r
 4. Update the config.txt file to fit your environment.  The instructions can be [found here](https://github.com/Conceiva/MovieTrailer/wiki/Configuration-Settings#client-configuration-file).
 5. Run the Mezzmo Movie Trailers Channel client using the Trailers command.  Instructions can be found here
 6. Copy the server folder to your Mezzmo channels location.  You should see other channels located there.  Typically the Mezzmo channels folder is located at c:\ProgramData\Conceiva\Mezzmo\Plugins\
-7. Open the Mezzmo Movie Trailers Channel 2 in the Mezzmo GUI and set the trailer path location in Properties->Settings .  More detailed instructions can be [found here](https://github.com/Conceiva/MovieTrailer/wiki/Configuration-Settings#server-configuration).
-8. You should see the trailers downloaded by the client appear in the Mezzmo GUI and you are ready to go  
+7.  Install the MovieTrailsers2 [channel into your](http://www.mezzmo.com/wiki/doku.php?id=adding_channels) Mezzmo library.
+9. Open the Mezzmo Movie Trailers Channel 2 in the Mezzmo GUI and set the trailer path location in Properties->Settings .  More detailed instructions can be [found here](https://github.com/Conceiva/MovieTrailer/wiki/Configuration-Settings#server-configuration).
+10. You should see the trailers downloaded by the client appear in the Mezzmo GUI and you are ready to go  
 
 <br>
 
