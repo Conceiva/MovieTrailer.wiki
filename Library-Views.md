@@ -1,6 +1,6 @@
 Last updated November 12, 2023
 
-Here are some various views of a library in Mezzmo and in Kodi with the Mezzmo Kodi addon.  Mezzmo offers full metadata and artwork support.  It also provides a fully customizable GUI so your library looks how you want in Kodi.  
+Here are some various views of a library in Mezzmo and in Kodi with the [Mezzmo Kodi addon](https://github.com/Conceiva/MezzmoKodiPlugin/wiki).  Mezzmo offers full metadata and artwork support.  It also provides a fully customizable GUI so your library looks how you want in Kodi.  
 
 Here are the 4 dynamic folders from the TMDB movie categories
 
