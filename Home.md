@@ -27,7 +27,7 @@ You might be wondering what makes this different than other trailer solutions ? 
 
 ### What's New ?
 
-Updated November 12, 2023
+Updated November 14, 2023
 
 - v0.0.3 final beta update released <br>
 Added all option to trailers for fetching all categories in a single command  <br>
@@ -38,6 +38,7 @@ Added support for Mezzmo Kodi addon integration  <br>
 
 **Potential Upcoming Features**  <br>
 * Identify and clean orphaned trailer files
+* Local artwork for improved quality and performance
 
 ***
 
