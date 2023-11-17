@@ -27,7 +27,19 @@ You might be wondering what makes this different than other trailer solutions ? 
 
 ### What's New ?
 
-Updated November 14, 2023
+Updated November 17, 2023
+
+- v2.0.0 Initial production release <br>
+Added clean files feature to find / delete orphaned trailer files and database records <br>
+Final code cleanup <br>
+Improved logging clarity <br>
+Local artwork feature added - client and server <br>
+Added movie trailer year information - server only <br>
+Added movie series / collection information - client and server <br>
+Fixed duplicate Mezzmo plugin ids with old movie trailers channel - server only <br>
+Added \ movies to paths for future TMDB TV series channel and more - client and server <br>
+Fixed trailers table CSV export not working <br>
+Replaced CSV ## delimiter with standard ", " for genres, directors etc.. <br>
 
 - v0.0.3 final beta update released <br>
 Added all option to trailers for fetching all categories in a single command  <br>
@@ -36,9 +48,7 @@ Added stats option to display trailer statistics  <br>
 Added support for Mezzmo Kodi addon integration  <br> 
 
 
-**Potential Upcoming Features**  <br>
-* Identify and clean orphaned trailer files
-* Local artwork for improved quality and performance
+
 
 ***
 
@@ -53,7 +63,7 @@ Added support for Mezzmo Kodi addon integration  <br>
 * Option to set output trailer output format to mp4 or mkv 
 * Full detailed logfile
 * Full Mezzmo Movie Trailers Channel statistics
-* Check and remove orphaned movie trailer files <b>Future</b>
+* Check and remove orphaned movie trailer files 
 * CSV export of trailer information and checker history 
 * Command line backups of Mezzmo Trailer Channel database
 * User ability to clear trailer information by movie category 
