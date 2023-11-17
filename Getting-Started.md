@@ -1,4 +1,4 @@
-Last updated November 13, 2023
+Last updated November 17, 2023
 
 There is a lot of information in this Wiki and it may feel a bit daunting to get started.  The goal of [this updated Mezzmo channel](https://github.com/Conceiva/MovieTrailer/wiki), the [Mezzmo Kodi addon](https://github.com/Conceiva/MezzmoKodiPlugin) and [Mezzmo](http://www.conceiva.com/products/mezzmo/default.asp) itself is to make things as easy as possible to give you your time back to enjoy viewing your media vs. spending all your time managing the tools and infrastructure.  
 
@@ -26,15 +26,13 @@ Before getting started with the Mezzmo Movie Trailers Channel 2 software it is r
 ### Getting help
 I am here to help.  I volunteered to take over maintaining the Mezzmo Kodi addon and channels like this as a labor of love and a passion to improve UPnP server integration with Kodi and provide a superior media sharing alternative for environments with multiple Kodi / non-Kodi clients.  I have tried some of the other solutions and decided to tackle the problem myself to improve my own Kodi experience.           
 
-There are two main, one on the [Mezzmo forums](http://forum.conceiva.com/showthread.php/10443-Mezzmo-Trailer-Checker) and the other on the [Kodi forums](https://forum.kodi.tv/showthread.php?tid=366906).  You can use for either help. I monitor both of them.
+There are two main, one on the [Mezzmo forums](http://forum.conceiva.com/showthread.php/10491-Mezzmo-Channels-Updates) and the other on the [Kodi forums](https://forum.kodi.tv/showthread.php?tid=366906).  You can use for either help. I monitor both of them.
 
 <br>
 
 Good luck and happy viewing. 
 
 Jeff
-
-
 
 
 
