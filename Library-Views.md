@@ -26,7 +26,8 @@ Additionally you will see a Mezzmo a Mezzmo Play Trailers option if you have [lo
 
 When you select the Mezzmo Movie Set option the Mezzmo Kodi addon will return a listing of movies in that series which are already a part of your Mezzmo library.
 
-![library7](https://github.com/Conceiva/MovieTrailer/assets/63779136/a5c6a79c-1545-40b5-8550-87418853b387)
+
+![library7](https://github.com/Conceiva/MovieTrailer/assets/63779136/a239e7c9-5854-4c6d-9367-63b7fa3f3a0a)
 
 
 
