@@ -1,4 +1,4 @@
-Last updated November 14, 2023
+Last updated November 17, 2023
 
 The Mezzmo Movie Trailers Channel client is totally command line driven.  Below are the current supported commands and what each one does, along with a suggested use process.
 
@@ -14,7 +14,8 @@ The Mezzmo Movie Trailers Channel has a small set of commands to operate the too
 | trailers pop            | Checks for Popular movies                                                                        | 
 | trailers top            | Checks for Top Rated movies                                                                      |
 | trailers all            | Checks for all for movie categories                                                              |
-| clean category          | Clears trailer database info for movies by category and deletes downloaded trailer files         |   
+| clean category          | Clears trailer database info for movies by category and deletes downloaded trailer files         |
+| clean files             | Analyzes trailer files and database entries for missing files and entries                        |   
 | csv trailers            | Creates a CSV file with the trailer information in the Mezzmo Movie Trailers Channel             |
 | csv history             | Creates a CSV file with the history information in the Mezzmo Movie Trailers Channel             |
 | stats                   | Generates [summary statistics](https://user-images.githubusercontent.com/63779136/282326233-8b439fdf-6413-400d-9907-1bc877564d42.jpg) for trailers                                                        | 
