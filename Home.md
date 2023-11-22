@@ -27,7 +27,16 @@ You might be wondering what makes this different than other trailer solutions ? 
 
 ### What's New ?
 
-Updated November 17, 2023
+Updated November 22, 2023
+
+- v2.0.1 Bug fix and feature update <br>
+Additional code cleanup - client and server <br>
+Fixed issue where the last 2 characters were being chopped off for the last actor, genre and director <br>
+Bug fix for no trailers being displayed when logging is enabled due to path change for v2.0.0 <br>
+Added producers and writers to trailer information - client and server <br>
+Added check for movie titles which have unprintable / stdout characters in Python <br>
+Added video as default value for category if improper setting value entered - server <br>
+Added setting to fetch up to 40 trailers per category per run vs. 20 previously - client <br>
 
 - v2.0.0 Initial production release <br>
 Added clean files feature to find / delete orphaned trailer files and database records <br>
