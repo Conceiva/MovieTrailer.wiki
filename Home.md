@@ -37,6 +37,7 @@ Added producers and writers to trailer information - client and server <br>
 Added check for movie titles which have unprintable / stdout characters in Python <br>
 Added video as default value for category if improper setting value entered - server <br>
 Added setting to fetch up to 40 trailers per category per run vs. 20 previously - client <br>
+Read [How to Upgrade](https://github.com/Conceiva/MovieTrailer/blob/main/How%20to%20Upgrade.txt) for upgrade instructions <br>
 
 - v2.0.0 Initial production release <br>
 Added clean files feature to find / delete orphaned trailer files and database records <br>
