@@ -1,4 +1,4 @@
-Last updated November 22, 2023
+Last updated November 30, 2023
 
 <br>
 
@@ -18,7 +18,7 @@ The client comes with a [sample configuration file](https://github.com/Conceiva/
 |                       | to your trailer folder where trailers and the database will be stored  **(see note 1)**    |                                                   
 | e:\mezzmo_channels\   | This is the trailer and database storage location from your Mezzmo server so it can find   |
 |                       | them.  It is highly recommended that this is on a local Mezzmo server drive **(see note 1)**   |
-| 20                    | Number of movie trailers to keep by type (0-20 recommended, 50 Max) 0 is unlimited         |                                               
+| 50                    | Number of movie trailers to keep by type (0-50 recommended, 100 Max) 0 is unlimited        |                                               
 | 1080			| Maximum resolution (1080, 720 or 480) of local trailers to be fetched                      |
 | logfile.txt		| Location of detailed logfile                                                               |
 | mp4                   | Output format.  mp4 or mkv.  mp4 is default.   **(see note 2)**                            |
