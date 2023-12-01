@@ -27,7 +27,14 @@ You might be wondering what makes this different than other trailer solutions ? 
 
 ### What's New ?
 
-Updated November 22, 2023
+Updated December 1, 2023
+- v2.0.2 Bug fix and performance update <br>
+Improved speed and significant reduction in TMDB API calls by changing the method / order for determining existing trailers in the database <br>
+Fixed a bug which was causing some trailers to be incorrectly deleted when checking the trailer limits and then rediscovered <br>
+Improved statistics shown at the end of a trailer check run <br>
+Increased configuration option for trailers to keep from 50 to 100 per category <br>
+Fixed bug where trailer artwork files were not being deleted during limit check trailer removals <br>
+
 
 - v2.0.1 Bug fix and feature update <br>
 Additional code cleanup - client and server <br>
@@ -50,13 +57,6 @@ Fixed duplicate Mezzmo plugin ids with old movie trailers channel - server only 
 Added \ movies to paths for future TMDB TV series channel and more - client and server <br>
 Fixed trailers table CSV export not working <br>
 Replaced CSV ## delimiter with standard ", " for genres, directors etc.. <br>
-
-- v0.0.3 final beta update released <br>
-Added all option to trailers for fetching all categories in a single command  <br>
-Enabled movie trailer keep limits from config file setting  <br>
-Added stats option to display trailer statistics  <br>
-Added support for Mezzmo Kodi addon integration  <br> 
-
 
 
 
