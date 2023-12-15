@@ -27,7 +27,11 @@ You might be wondering what makes this different than other trailer solutions ? 
 
 ### What's New ?
 
-Updated December 1, 2023
+Updated December 15, 2023
+- v2.0.3 Improved automation update <br>
+Added feature to trim database history table to 1000 lines and the logfile to 15000 lines automatically getting to 100% completely maintenance free running when running as a scheduled task <br>
+Modified the total fetch counter to be for the last 30 days to align to the automatic pruning of the history table <br>
+
 - v2.0.2 Bug fix and performance update <br>
 Improved speed and significant reduction in TMDB API calls by changing the method / order for determining existing trailers in the database <br>
 Fixed a bug which was causing some trailers to be incorrectly deleted when checking the trailer limits and then rediscovered <br>
