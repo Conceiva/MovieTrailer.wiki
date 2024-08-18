@@ -27,20 +27,33 @@ You might be wondering what makes this different than other trailer solutions ? 
 
 ### What's New ?
 
-Updated December 15, 2023
-- v2.0.3 Improved automation update <br>
+Updated August 18, 2024
+
+- **v2.0.5 Bug fix and feature update <br>**
+Updated yt-dlp.exe to eliminate warning messages  <br>
+Added automatic yt-dlp.exe update checking/updating to the latest version  <br>
+Added automatic deletion of artwork, along with trailer files, when maximum number of trailers to keep is reached.  Previously just the trailer files were automatically deleted.  <br>
+Added automatic logfile pruning to keep it from growing beyond 16,000 lines.  <br>
+Fixed bug where trailers were being deleted when they were below the maximum amount to keep per category  <br>
+Added setting to limit the maximum number of new trailers per category to fetch per run  <br>
+
+- **v2.0.4 Bug fixes <br>**
+Fixed API key issue causing 401 errors from TMDB <br>
+Updated yt-dlp.exe to a new version to fix other You Tube errors <br>
+Updated format parsing to handle newer You Tube formats <br>
+
+- **v2.0.3 Improved automation update <br>**
 Added feature to trim database history table to 1000 lines and the logfile to 15000 lines automatically getting to 100% completely maintenance free running when running as a scheduled task <br>
 Modified the total fetch counter to be for the last 30 days to align to the automatic pruning of the history table <br>
 
-- v2.0.2 Bug fix and performance update <br>
+- **v2.0.2 Bug fix and performance update <br>**
 Improved speed and significant reduction in TMDB API calls by changing the method / order for determining existing trailers in the database <br>
 Fixed a bug which was causing some trailers to be incorrectly deleted when checking the trailer limits and then rediscovered <br>
 Improved statistics shown at the end of a trailer check run <br>
 Increased configuration option for trailers to keep from 50 to 100 per category <br>
 Fixed bug where trailer artwork files were not being deleted during limit check trailer removals <br>
 
-
-- v2.0.1 Bug fix and feature update <br>
+- **v2.0.1 Bug fix and feature update <br>**
 Additional code cleanup - client and server <br>
 Fixed issue where the last 2 characters were being chopped off for the last actor, genre and director <br>
 Bug fix for no trailers being displayed when logging is enabled due to path change for v2.0.0 <br>
@@ -50,7 +63,7 @@ Added video as default value for category if improper setting value entered - se
 Added setting to fetch up to 40 trailers per category per run vs. 20 previously - client <br>
 Read [How to Upgrade](https://github.com/Conceiva/MovieTrailer/blob/main/How%20to%20Upgrade.txt) for upgrade instructions <br>
 
-- v2.0.0 Initial production release <br>
+- **v2.0.0 Initial production release <br>**
 Added clean files feature to find / delete orphaned trailer files and database records <br>
 Final code cleanup <br>
 Improved logging clarity <br>
@@ -73,7 +86,7 @@ Replaced CSV ## delimiter with standard ", " for genres, directors etc.. <br>
 * Download movie trailers for local playback through your Mezzmo server
 * User selectable feature of 480P, 720P or 1080P quality trailers (if available, otherwise best quality available)
 * Automatically move trailers to designated location (i.e. NAS, local disk etc.)
-* Option for how many movies to keep for each category (1-50) or unlimited
+* Option for how many movies to keep for each category (1-100) or unlimited
 * Option to set output trailer output format to mp4 or mkv 
 * Full detailed logfile
 * Full Mezzmo Movie Trailers Channel statistics
