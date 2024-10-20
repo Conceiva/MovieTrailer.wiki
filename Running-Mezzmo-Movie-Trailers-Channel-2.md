@@ -1,4 +1,4 @@
-Last updated November 17, 2023
+Last updated October 20,2024
 
 The Mezzmo Movie Trailers Channel client is totally command line driven.  Below are the current supported commands and what each one does, along with a suggested use process.
 
@@ -23,10 +23,10 @@ The Mezzmo Movie Trailers Channel has a small set of commands to operate the too
 
 <br>
 
-**Example use**: 
+**Example uses**: 
 
 movie_trailers.py trailers all <br>
-
+movie_trailers.exe trailers all <br>
 <br>
     
 ### Recommended Usage Sequence
