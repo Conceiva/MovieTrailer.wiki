@@ -27,7 +27,13 @@ You might be wondering what makes this different than other trailer solutions ? 
 
 ### What's New ?
 
-Updated August 18, 2024
+Updated October 20, 2024
+
+- **v2.0.6 Bug fix and feature update <br>**
+Fixed new fetch counter limit bug where limit could be reached incorrectly  <br>
+Updated client code to support Windows 64 exe format  <br>
+Added Windows x64 release format for client along with native Python <br>
+
 
 - **v2.0.5 Bug fix and feature update <br>**
 Updated yt-dlp.exe to eliminate warning messages  <br>
@@ -63,18 +69,6 @@ Added video as default value for category if improper setting value entered - se
 Added setting to fetch up to 40 trailers per category per run vs. 20 previously - client <br>
 Read [How to Upgrade](https://github.com/Conceiva/MovieTrailer/blob/main/How%20to%20Upgrade.txt) for upgrade instructions <br>
 
-- **v2.0.0 Initial production release <br>**
-Added clean files feature to find / delete orphaned trailer files and database records <br>
-Final code cleanup <br>
-Improved logging clarity <br>
-Local artwork feature added - client and server <br>
-Added movie trailer year information - server only <br>
-Added movie series / collection information - client and server <br>
-Fixed duplicate Mezzmo plugin ids with old movie trailers channel - server only <br>
-Added \ movies to paths for future TMDB TV series channel and more - client and server <br>
-Fixed trailers table CSV export not working <br>
-Replaced CSV ## delimiter with standard ", " for genres, directors etc.. <br>
-
 
 
 ***
@@ -94,7 +88,7 @@ Replaced CSV ## delimiter with standard ", " for genres, directors etc.. <br>
 * CSV export of trailer information and checker history 
 * Command line backups of Mezzmo Trailer Channel database
 * User ability to clear trailer information by movie category 
-
+* Client software now available in both native Python and Windows x64 exe formats - **New**
 
 <br>
 <br>
