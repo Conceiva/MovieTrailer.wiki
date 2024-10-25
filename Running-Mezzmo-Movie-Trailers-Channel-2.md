@@ -53,7 +53,7 @@ The Mezzmo Movie Trailers Channel 2 update is designed for full automation, like
 |      Setting             |                                           Value                                                                 |
 |--------------------------|-----------------------------------------------------------------------------------------------------------------|
 | Program / Script         | This is the location of your Python.exe file (i.e. c:\python310\python.exe )                                    |
-| Add Arguments (optional) | Full path to the client software and arguments  (i.e D:\Mezzmo\Mezzmo_Channels\movie_trailers.py trailers all ) |
+| Add Arguments (optional) | Full path to the client software and arguments  (i.e D:\Mezzmo\Mezzmo_Channels\movie_trailers\movie_trailers.py trailers all ) |
 | Start in (optional)      | Full path to the client software (i.e D:\Mezzmo\Mezzmo_Channels\ )                                              |
 
 <br>
@@ -66,7 +66,7 @@ The Mezzmo Movie Trailers Channel 2 update is designed for full automation, like
 
 |      Setting             |                                           Value                                                                 |
 |--------------------------|-----------------------------------------------------------------------------------------------------------------|
-| Program / Script         | This is the location of Windows 64 exe file (i.e. D:\Mezzmo\Mezzmo_Channels\movie_trailers.exe )                |
+| Program / Script         | This is the location of Windows 64 exe file (i.e. D:\Mezzmo\Mezzmo_Channels\movie_trailers\movie_trailers.exe ) |
 | Add Arguments (optional) | Additional arguments (i.e  trailers all )                                                                       |
 | Start in (optional)      | Full path to the client software (i.e D:\Mezzmo\Mezzmo_Channels\ )                                              |
 
