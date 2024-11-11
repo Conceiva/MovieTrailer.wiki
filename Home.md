@@ -27,7 +27,12 @@ You might be wondering what makes this different than other trailer solutions ? 
 
 ### What's New ?
 
-Updated October 20, 2024
+Updated November 11, 2024, 2024
+
+- **v2.0.7 Bug fix and error handling improvement <br>**
+Improved exception handling reporting to make troubleshooting easier <br>
+Fixed bug where TMDB trailer titles with nonprintable characters could cause an exception error and trailer fetching to end prematurely. <br>
+
 
 - **v2.0.6 Bug fix and feature update <br>**
 Fixed new fetch counter limit bug where limit could be reached incorrectly  <br>
