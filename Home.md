@@ -10,10 +10,13 @@
 
 Here are useful links to help with continuing support for the Mezzmo Kodi addon, channels and such which are supported by jbinkley60. 
 
+[New Mezzmo Kodi addon Wiki ](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki)
+
 [New Mezzmo Movie Trailer Wiki](https://github.com/jbinkley60/MezzmoMovieTrailer/wiki)  <br>
 
 [New Mezzmo Movie Trailer GitHub Code Repository](https://github.com/jbinkley60/MezzmoMovieTrailer)    <br>
 
+<br>
 
 Over the next week or so I'll be moving the remaining repos, updating some links in the Wiki pages and more.  Support will still be available via the [Kodi forum](https://forum.kodi.tv/showthread.php?tid=366906) or via [GitHub](https://github.com/jbinkley60/MezzmoMovieTrailer/issues). 
 
